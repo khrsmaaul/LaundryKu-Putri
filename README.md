@@ -2,6 +2,8 @@
 
 Aplikasi web untuk menghitung biaya laundry kiloan di Laundry Bersih Jaya. Dibuat dengan Python dan Streamlit sebagai proyek UAS Pemrograman Dasar.
 
+**Coba langsung:** https://laundryku-putri.streamlit.app/
+
 ## Fitur
 - Hitung biaya layanan reguler atau ekspres
 - Diskon otomatis berdasarkan berat dan status member
